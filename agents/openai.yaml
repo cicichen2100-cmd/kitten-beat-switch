@@ -1,0 +1,4 @@
+interface:
+  display_name: "一拍变小猫"
+  short_description: "上传一张照片，用 5.0F 生成同场景的真实幼猫，跟着音乐切回原照"
+  default_prompt: "用 $kitten-beat-switch 把这张照片的主角变成小猫，跟着音乐在小猫和原图之间切换。"
